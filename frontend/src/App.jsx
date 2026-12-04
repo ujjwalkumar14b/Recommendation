@@ -29,11 +29,6 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      <footer className="site-footer">
-        <div className="container text-center">
-          <span>PickPerfect — E-commerce Website Powered by Explainable Recommendations.</span>
-        </div>
-      </footer>
     </>
   );
 }
