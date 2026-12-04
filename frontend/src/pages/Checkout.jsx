@@ -61,8 +61,7 @@ export default function Checkout() {
 
   return (
     <section className="container checkout-page">
-      <div className="breadcrumb-line"><Link to="/cart">Your bag</Link><i className="bi bi-chevron-right" /><span>Checkout</span></div>
-      <div className="checkout-heading"><span className="section-kicker">ALMOST YOURS</span><h1>Delivery details</h1><p>Where should we bring your thoughtful finds?</p></div>
+      <div className="checkout-heading"><h1>Delivery details</h1></div>
       {error && <div className="alert alert-danger">{error}</div>}
       <div className="row g-5">
         <div className="col-lg-7">
